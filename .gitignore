@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Generated / downloaded media
+downloads/
+output/
+*.mp4
+*.webm
+*.mkv
+subscribe_text.png
+
+# Sensitive
+cookies.txt
